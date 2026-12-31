@@ -1,0 +1,19 @@
+index.html
+  s_591c74a3559b5e::t_ecb605c4c3bf40 14-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "766197ac7eef91381e49377e105d34405ef7a400",
+  "prompts": {},
+  "sessions": {
+    "s_591c74a3559b5e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "52218127-7b97-4d55-be65-82fbbda7d931",
+        "model": "unknown"
+      },
+      "human_author": "Pradip Kshirsagar <pradipdkshirsagar@gmail.com>"
+    }
+  }
+}
