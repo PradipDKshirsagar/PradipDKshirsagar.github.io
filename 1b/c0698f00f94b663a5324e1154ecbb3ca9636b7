@@ -1,0 +1,21 @@
+index.html
+  s_b3d56f678cb986::t_021c7f73e17b9c 143,154-155,165,174,176,181,183,188,190,195
+style.css
+  s_b3d56f678cb986::t_12142884d2fa24 88,92-93,96,132-133,137-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1bc0698f00f94b663a5324e1154ecbb3ca9636b7",
+  "prompts": {},
+  "sessions": {
+    "s_b3d56f678cb986": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b3d56f678cb986",
+        "model": "unknown"
+      },
+      "human_author": "Pradip Kshirsagar <pradipdkshirsagar@gmail.com>"
+    }
+  }
+}
