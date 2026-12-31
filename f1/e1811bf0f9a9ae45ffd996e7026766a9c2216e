@@ -1,0 +1,21 @@
+index.html
+  s_54b8af87130292::t_b5550d4784cf11 67,137-147,187-193
+style.css
+  s_54b8af87130292::t_bde5ac4a84c059 83,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f1e1811bf0f9a9ae45ffd996e7026766a9c2216e",
+  "prompts": {},
+  "sessions": {
+    "s_54b8af87130292": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_54b8af87130292",
+        "model": "unknown"
+      },
+      "human_author": "Pradip Kshirsagar <pradipdkshirsagar@gmail.com>"
+    }
+  }
+}
