@@ -87,6 +87,14 @@ h3 { margin: 0; color: var(--dark); font-size: 20px; }
 .metric { background: var(--soft); border-radius: 6px; padding: 6px 10px; font-weight: 600; color: var(--dark); font-size: 15px !important; }
 .links { margin-top: auto; display: flex; gap: 16px; font-weight: 600; font-size: 15px; }
 
+/* Reels */
+.reels { display: grid; grid-template-columns: repeat(3, minmax(0, 250px)); justify-content: space-evenly; gap: 24px; }
+.reel { margin: 0; }
+.reel video { display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 560px; object-fit: contain; background: var(--dark); border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(11, 59, 48, .12); }
+.reel figcaption { margin-top: 10px; text-align: center; font-weight: 700; color: var(--dark); }
+.reel figcaption span { color: var(--mute); font-weight: 400; white-space: nowrap; }
+.reel figcaption { font-size: 16px; }
+
 /* Skills */
 .skills { display: grid; grid-template-columns: 160px 1fr; gap: 14px 16px; margin: 0; }
 .skills dt { font-weight: 700; color: var(--dark); padding-top: 3px; }
@@ -120,6 +128,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-2); outlin
 @media (max-width: 860px) {
   .stats { grid-template-columns: repeat(2, 1fr); }
   .cards { grid-template-columns: 1fr; }
+  .reels { grid-template-columns: minmax(0, 300px); justify-content: center; }
   .about, .two { grid-template-columns: 1fr; gap: 24px; }
 }
 @media (max-width: 640px) {
