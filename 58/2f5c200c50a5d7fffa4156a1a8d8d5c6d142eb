@@ -1,0 +1,27 @@
+favicon.svg
+  s_591c74a3559b5e::t_5ab3c7e9a05f9f 1
+style.css
+  s_591c74a3559b5e::t_30ac6cc57104c6 1-53,55-102,104-128
+  s_591c74a3559b5e::t_29c99966218032 103
+  s_591c74a3559b5e::t_7acb7135b8fbef 54
+index.html
+  s_591c74a3559b5e::t_4f48df51987427 1-215
+README.md
+  s_591c74a3559b5e::t_ab89ca27f622e1 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "582f5c200c50a5d7fffa4156a1a8d8d5c6d142eb",
+  "prompts": {},
+  "sessions": {
+    "s_591c74a3559b5e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "52218127-7b97-4d55-be65-82fbbda7d931",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Pradip Kshirsagar <pradipdkshirsagar@gmail.com>"
+    }
+  }
+}
