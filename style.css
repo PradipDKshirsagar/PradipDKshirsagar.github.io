@@ -85,14 +85,15 @@ h3 { margin: 0; color: var(--dark); font-size: 20px; }
 .card p { margin: 0 0 12px; font-size: 16px; }
 .tags { color: var(--accent); font-size: 14px !important; margin-top: 4px !important; }
 .metric { background: var(--soft); border-radius: 6px; padding: 6px 10px; font-weight: 600; color: var(--dark); font-size: 15px !important; }
-.links { margin-top: auto; display: flex; gap: 16px; font-weight: 600; font-size: 15px; }
+.links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 14px; font-weight: 600; font-size: 15px; }
 
 /* Reels */
 .reels { display: grid; grid-template-columns: repeat(3, minmax(0, 250px)); justify-content: space-evenly; gap: 24px; }
-.reel { margin: 0; }
+.reel { margin: 0; scroll-snap-align: center; }
+.swipe-hint { display: none; }
 .reel video { display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 560px; object-fit: contain; background: var(--dark); border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(11, 59, 48, .12); }
 .reel figcaption { margin-top: 10px; text-align: center; font-weight: 700; color: var(--dark); }
-.reel figcaption span { color: var(--mute); font-weight: 400; white-space: nowrap; }
+.reel figcaption span { display: block; color: var(--mute); font-weight: 400; font-size: 14px; }
 .reel figcaption { font-size: 16px; }
 
 /* Skills */
@@ -128,12 +129,15 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent-2); outlin
 @media (max-width: 860px) {
   .stats { grid-template-columns: repeat(2, 1fr); }
   .cards { grid-template-columns: 1fr; }
-  .reels { grid-template-columns: minmax(0, 300px); justify-content: center; }
+  .reels { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(72%, 280px); justify-content: start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 24px 10px; margin: 0 -24px; scroll-padding: 0 24px; -webkit-overflow-scrolling: touch; }
+  .swipe-hint { display: inline; }
   .about, .two { grid-template-columns: 1fr; gap: 24px; }
 }
 @media (max-width: 640px) {
-  .nav ul { gap: 14px; }
-  .nav ul li:nth-child(n+4) { display: none; }
+  .nav-in { gap: 14px; }
+  .logo { flex-shrink: 0; }
+  .nav ul { gap: 16px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; padding: 6px 0; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); padding-right: 24px; }
+  .nav ul::-webkit-scrollbar { display: none; }
   .hero { padding: 56px 0 48px; }
   .skills { grid-template-columns: 1fr; gap: 6px; }
   .skills dd { margin-bottom: 10px; }
