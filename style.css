@@ -1,6 +1,7 @@
 :root {
   --dark: #0B3B30;
-  --accent: #0E9F6E;
+  --accent: #0E9F6E;      /* decoration: borders, bullets, rules */
+  --accent-ink: #047857;  /* text and text backgrounds: 4.5:1 or more against white */
   --accent-2: #8FE8C4;
   --soft: #E6F7EF;
   --line: #B4E3CE;
@@ -20,7 +21,7 @@ body {
   font-size: 17px;
   line-height: 1.6;
 }
-a { color: var(--accent); }
+a { color: var(--accent-ink); }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
 .skip { position: absolute; left: -9999px; }
@@ -63,7 +64,7 @@ h3 { margin: 0; color: var(--dark); font-size: 20px; }
 .values { list-style: none; margin: 0; padding: 20px; background: var(--soft); border-radius: 10px; }
 .values li { display: flex; gap: 10px; margin-bottom: 12px; }
 .values li:last-child { margin-bottom: 0; }
-.values span { color: var(--accent); font-weight: 800; }
+.values span { color: var(--accent-ink); font-weight: 800; }
 
 /* Timeline */
 .timeline { list-style: none; margin: 0 0 0 6px; padding: 0 0 0 24px; border-left: 2px solid var(--line); }
@@ -71,8 +72,8 @@ h3 { margin: 0; color: var(--dark); font-size: 20px; }
 .job:last-child { margin-bottom: 0; }
 .job::before { content: ""; position: absolute; left: -33px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--accent); }
 .job-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
-.org { margin: 2px 0 8px; color: var(--accent); font-weight: 600; }
-.date { background: var(--accent); color: #fff; font-size: 14px; padding: 2px 12px; border-radius: 12px; white-space: nowrap; }
+.org { margin: 2px 0 8px; color: var(--accent-ink); font-weight: 600; }
+.date { background: var(--accent-ink); color: #fff; font-size: 14px; padding: 2px 12px; border-radius: 12px; white-space: nowrap; }
 .promo { margin: 0 0 8px; color: var(--mute); font-style: italic; }
 .job ul { margin: 0; padding-left: 20px; }
 .job li { margin-bottom: 6px; }
@@ -83,7 +84,7 @@ h3 { margin: 0; color: var(--dark); font-size: 20px; }
 .card { display: flex; flex-direction: column; border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 10px; padding: 20px; background: var(--card); transition: box-shadow .2s, transform .2s; }
 .card:hover { box-shadow: 0 8px 24px rgba(11, 59, 48, .12); transform: translateY(-2px); }
 .card p { margin: 0 0 12px; font-size: 16px; }
-.tags { color: var(--accent); font-size: 14px !important; margin-top: 4px !important; }
+.tags { color: var(--accent-ink); font-size: 14px !important; margin-top: 4px !important; }
 .metric { background: var(--soft); border-radius: 6px; padding: 6px 10px; font-weight: 600; color: var(--dark); font-size: 15px !important; }
 .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 14px; font-weight: 600; font-size: 15px; }
 
@@ -113,13 +114,13 @@ main > section.contact { padding-bottom: 72px; }
 .email-box { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; width: fit-content; max-width: 100%; }
 .email-label { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--mute); font-weight: 700; }
 .email-addr { font-size: 19px; font-weight: 700; color: var(--dark); user-select: all; word-break: break-all; }
-.copy-btn { font: inherit; font-size: 15px; font-weight: 600; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+.copy-btn { font: inherit; font-size: 15px; font-weight: 600; background: var(--accent-ink); color: #fff; border: 0; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
 .copy-btn:hover { background: var(--dark); }
 .copy-btn:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; }
-.copy-status { color: var(--accent); font-weight: 600; font-size: 15px; }
+.copy-status { color: var(--accent-ink); font-weight: 600; font-size: 15px; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 .contact-links a { border: 2px solid var(--accent); border-radius: 8px; padding: 10px 18px; text-decoration: none; font-weight: 600; }
-.contact-links a:hover, .contact-links a:focus-visible { background: var(--accent); color: #fff; }
+.contact-links a:hover, .contact-links a:focus-visible { background: var(--accent-ink); color: #fff; }
 
 footer { background: var(--dark); color: #CFE7DD; padding: 20px 0; font-size: 14px; text-align: center; }
 
