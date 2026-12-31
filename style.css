@@ -101,6 +101,13 @@ h3 { margin: 0; color: var(--dark); font-size: 20px; }
 
 /* Contact */
 main > section.contact { padding-bottom: 72px; }
+.email-box { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; width: fit-content; max-width: 100%; }
+.email-label { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--mute); font-weight: 700; }
+.email-addr { font-size: 19px; font-weight: 700; color: var(--dark); user-select: all; word-break: break-all; }
+.copy-btn { font: inherit; font-size: 15px; font-weight: 600; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+.copy-btn:hover { background: var(--dark); }
+.copy-btn:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; }
+.copy-status { color: var(--accent); font-weight: 600; font-size: 15px; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 .contact-links a { border: 2px solid var(--accent); border-radius: 8px; padding: 10px 18px; text-decoration: none; font-weight: 600; }
 .contact-links a:hover, .contact-links a:focus-visible { background: var(--accent); color: #fff; }

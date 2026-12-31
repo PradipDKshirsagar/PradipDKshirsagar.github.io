@@ -57,7 +57,7 @@
       <p class="lead">I build secure, high-performance enterprise SaaS, and I build AI agents in Python as open-source projects. Based in Pune, India.</p>
       <div class="cta">
         <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn ghost" href="mailto:pradipdkshirsagar@gmail.com">Get in touch</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
       </div>
       <ul class="stats" aria-label="Highlights">
         <li><b>7+</b><span>years in SaaS</span></li>
@@ -205,8 +205,15 @@
     <section id="contact" class="wrap contact">
       <h2>Contact</h2>
       <p>I'm always happy to connect with engineers who enjoy Rails, performance tuning or building with LLMs.</p>
+      <div class="email-box">
+        <span class="email-label">Email</span>
+        <span class="email-addr" id="email">pradipdkshirsagar@gmail.com</span>
+        <button type="button" class="copy-btn" id="copy-email">Copy</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
       <div class="contact-links">
-        <a href="mailto:pradipdkshirsagar@gmail.com">✉ pradipdkshirsagar@gmail.com</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pradipdkshirsagar@gmail.com" target="_blank" rel="noopener">✉ Write in Gmail</a>
+        <a href="mailto:pradipdkshirsagar@gmail.com">✉ Open email app</a>
         <a href="https://www.linkedin.com/in/pradipdkshirsagar" target="_blank" rel="noopener">in LinkedIn</a>
         <a href="https://github.com/PradipDKshirsagar" target="_blank" rel="noopener">⌘ GitHub</a>
       </div>
@@ -216,5 +223,30 @@
   <footer>
     <div class="wrap">© 2026 Pradip Kshirsagar · Pune, India</div>
   </footer>
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-email');
+      var status = document.getElementById('copy-status');
+      var email = document.getElementById('email').textContent.trim();
+      function done(msg) { status.textContent = msg; setTimeout(function () { status.textContent = ''; }, 4000); }
+      btn.addEventListener('click', function () {
+        // Select the address first so the user can always copy it manually.
+        var r = document.createRange();
+        r.selectNodeContents(document.getElementById('email'));
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        if (ok) { done('Copied!'); return; }
+        if (!(navigator.clipboard && window.isSecureContext)) { manual(); return; }
+        var settled = false;
+        var timer = setTimeout(function () { if (!settled) { settled = true; manual(); } }, 1000);
+        navigator.clipboard.writeText(email).then(
+          function () { if (!settled) { settled = true; clearTimeout(timer); done('Copied!'); } },
+          function () { if (!settled) { settled = true; clearTimeout(timer); manual(); } }
+        );
+      });
+      function manual() { done('Selected. Press Ctrl/⌘+C to copy'); }
+    })();
+  </script>
 </body>
 </html>
